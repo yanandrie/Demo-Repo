@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      .container {
+        height: 100%;
+        width: 100%;
+        background-color: #e2e8f0;
+        padding: 30px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      main {
+        background-color: white;
+        height: auto;
+        width: 680px;
+        border-radius: 15px;
+        overflow: hidden;
+      }
+      .profile-header {
+        background-color: slateblue;
+        height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      h1 {
+        color: white;
+        margin-top: 8px;
+      }
+      .profile-container {
+        display: flex;
+        column-gap: 15px;
+        padding: 15px;
+        margin-top: 20px;
+      }
+      img {
+        height: 130px;
+        width: 130px;
+        border-radius: 100%;
+        border: 2px solid rgb(134, 133, 133);
+      }
+      .profile-info {
+        flex: 1;
+
+        display: flex;
+        flex-direction: column;
+        row-gap: 15px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      li {
+        margin-bottom: 8px;
+        border-bottom: 1px solid #c4c2c2;
+        padding-bottom: 5px;
+      }
+      section {
+        padding: 0px 20px;
+        color: rgb(44, 43, 43);
+        margin-bottom: 20px;
+      }
+      h3 {
+        margin-bottom: 15px;
+      }
+
+      span {
+        font-weight: 600;
+      }
+      strong {
+        display: inline-block;
+        width: 190px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <section class="profile-header">
+          <h1>Student Profile</h1>
+        </section>
+        <section class="profile-container">
+          <img src="profile-picture.png" alt="Profile" />
+          <div class="profile-info">
+            <h2>Andrian Marcito</h2>
+            <ul>
+              <li><span>Year Level:</span> 4th Year College</li>
+              <li>
+                <span>Course:</span> Bachelor of Science in Information Systems
+              </li>
+              <li><span>School:</span> I-tech College Bago City Inc.</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h3>Personal Information</h3>
+          <ul>
+            <li><strong>Student ID:</strong> I-TECH-2023-001166</li>
+            <li><strong>Date of Birth:</strong> September 27, 2003</li>
+            <li><strong>Age:</strong> 21</li>
+            <li><strong>Gender:</strong> Male</li>
+            <li><strong>Nationality:</strong> Filipino</li>
+            <li>
+              <strong>Address:</strong>Barangay Binubuhan, Bago City, Negros
+              Occidental
+            </li>
+            <li><strong>Contact Number:</strong> +63 66 501 6977</li>
+            <li><strong>Email:</strong> andrianmarcito@gmail.com</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Parents / Guardian</h3>
+          <ul>
+            <li><strong>Father:</strong> Norman Marcito</li>
+            <li><strong>Mother:</strong> Virginia Marcito</li>
+            <li><strong>Guardian Contact:</strong> +63 66 501 6977</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Academic Information</h3>
+          <ul>
+            <li><strong>Subject:</strong> Application Development</li>
+            <li><strong>grades:</strong> 80</li>
+            <li><strong>Adviser:</strong> Rafael Claveria</li>
+            <li><strong>School Year:</strong> 2025-2026</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>School History</h3>
+          <ul>
+            <li>
+              <strong>College (2025 Present)</strong>I-tech College Bago City
+              Inc.
+            </li>
+            <li>
+              <strong>Senior High School (2021-2022)</strong>I-tech Computer
+              Education Bago City Inc.
+            </li>
+            <li>
+              <strong>Junior High School (2019-2020)</strong>Ramon Torres
+              Louisiana National High School
+            </li>
+            <li>
+              <strong>Elementary (2015-2016)</strong>Don Salvador Benedicto
+              Memorial School
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h3>Extracurricular Activities</h3>
+          <ul>
+            <li>Present - SSG Senator</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
